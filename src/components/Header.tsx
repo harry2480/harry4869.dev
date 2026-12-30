@@ -33,7 +33,7 @@ const Header: React.FC<HeaderProps> = ({ onMenuToggle, onFloorClick }) => {
 
         {/* GitHub Icon Link */}
         <a 
-          href="https://github.com/harry2480/portfolio"
+          href="https://github.com/harry2480/harry4869.dev"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub Profile"

@@ -1,6 +1,6 @@
 # portfolio AIエージェントへの指針 (AGENTS.md)
 
-このファイルは、`harry2480.dev` ポートフォリオリポジトリでコードを操作する際の AI エージェントへのルールおよび指針を提供します。
+このファイルは、`harry4869.dev` ポートフォリオリポジトリでコードを操作する際の AI エージェントへのルールおよび指針を提供します。
 
 **プロジェクト概要**: ビル / エレベーターをモチーフにした個人ポートフォリオサイト。Floor01〜Floor07 の各フロアに Entrance / Works / Skill / About / Blog / GitHub PRs / Records を配置し、エレベーター演出と GSAP アニメーションで遷移する。Next.js 14 (App Router) を **静的エクスポート（`output: 'export'`）** でビルドし、Cloudflare Pages にデプロイ。動的データは Cloudflare Pages Functions で提供する。
 
