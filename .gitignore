@@ -62,3 +62,7 @@ pnpm-workspace.yaml
 
 # Local project folders that are generated or not needed in repo
 /out/
+
+# Cloudflare（ローカル用シークレット / キャッシュ）
+.dev.vars
+.wrangler/
